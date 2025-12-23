@@ -1,0 +1,12 @@
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/www/
+
+# laravel
+backend/vendor/
+backend/.env
+backend/storage/*.key
+
+# OS
+.DS_Store
